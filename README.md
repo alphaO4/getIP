@@ -1,5 +1,6 @@
 # getIP
 The Home of the getIP python package.
+[![Test and Release](https://github.com/alphaO4/getIP/actions/workflows/python-publish.yml/badge.svg)](https://github.com/alphaO4/getIP/actions/workflows/python-publish.yml)
 ---
 
 # GetIP Module
